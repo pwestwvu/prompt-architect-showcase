@@ -38,6 +38,16 @@ Both tools together, for less than buying them separately.
 
 **Get it:** https://pwest1.gumroad.com/l/fkxvrrj
 
+## Folder Structure Architect v1.1
+
+The newest addition to the collection. Prompt Architect designs a prompt and Agent Architect designs an agent — Folder Structure Architect designs the *workspace* they live in: a folder structure that becomes an AI agent's long-term memory, so any fresh session can read a small set of standing files and pick up exactly where the last one left off.
+
+- Interviews the operator, then designs, builds, and migrates the structure
+- Proves itself with a golden-question eval and measures its own token efficiency in numbers — **7.7× fewer tokens** than raw records in the reference system (Dec 9, 2026), **≈16.3×** after its second optimization round (Dec 12, 2026), with the structured arm also scoring higher on accuracy in both runs
+- Audits the structure daily, so the efficiency is kept, not just achieved
+
+**Status:** packaged with the Architect collection on GitHub, alongside Prompt Architect and Agent Architect.
+
 ## See what a run feels like
 
 [`SAMPLE.md`](SAMPLE.md) shows an illustrative mini-interview and the shape of the output. It is a sample written for this page, not an excerpt of the paid packs.
